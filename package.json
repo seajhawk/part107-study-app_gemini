@@ -47,6 +47,6 @@
     ]
   },
   "devDependencies": {
-    "@playwright/test": "^1.55.0"
+    "@playwright/test": "^1.56.1"
   }
 }
